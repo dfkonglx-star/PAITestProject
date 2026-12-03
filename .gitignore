@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# 原始数据太大，不上传（下载方法见 raw_data/README.md）
+raw_data/*
+!raw_data/README.md
+!raw_data/foodkeeper.json
+
+# YOLO 训练产生的文件
+runs/
+*.zip
+yolo11*.pt
+
+# 个人数据
+user_data/
+
+# 本地备份
+_backup_*/
+
+# 编辑器和系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+
+README.md
+docs/

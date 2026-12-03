@@ -1,0 +1,406 @@
+{
+ "edges": [
+  {
+   "a": "milk",
+   "b": "soy milk",
+   "weight": 0.9,
+   "note": "1:1 等量替换"
+  },
+  {
+   "a": "milk",
+   "b": "almond milk",
+   "weight": 0.85,
+   "note": "1:1，烘焙味道略淡"
+  },
+  {
+   "a": "milk",
+   "b": "evaporated milk",
+   "weight": 0.8,
+   "note": "淡奶和水 1:1 兑开"
+  },
+  {
+   "a": "milk",
+   "b": "yogurt",
+   "weight": 0.7,
+   "note": "酸奶加点水稀释，适合烘焙/酱汁"
+  },
+  {
+   "a": "milk",
+   "b": "cream",
+   "weight": 0.7,
+   "note": "奶油加水 1:1 稀释"
+  },
+  {
+   "a": "milk",
+   "b": "coconut milk",
+   "weight": 0.65,
+   "note": "椰奶味道重，适合咖喱/甜品"
+  },
+  {
+   "a": "buttermilk",
+   "b": "yogurt",
+   "weight": 0.85,
+   "note": "酸奶加少许牛奶"
+  },
+  {
+   "a": "buttermilk",
+   "b": "milk",
+   "weight": 0.8,
+   "note": "1 杯牛奶加 1 汤匙柠檬汁静置 5 分钟"
+  },
+  {
+   "a": "sour cream",
+   "b": "yogurt",
+   "weight": 0.9,
+   "note": "希腊酸奶最接近"
+  },
+  {
+   "a": "cream",
+   "b": "evaporated milk",
+   "weight": 0.7,
+   "note": "适合汤和酱汁，不能打发"
+  },
+  {
+   "a": "cream",
+   "b": "coconut milk",
+   "weight": 0.65,
+   "note": "全脂椰奶"
+  },
+  {
+   "a": "cream cheese",
+   "b": "ricotta cheese",
+   "weight": 0.7,
+   "note": "质地松一点"
+  },
+  {
+   "a": "cream cheese",
+   "b": "cottage cheese",
+   "weight": 0.65,
+   "note": "打匀再用"
+  },
+  {
+   "a": "butter",
+   "b": "margarine",
+   "weight": 0.95,
+   "note": "1:1"
+  },
+  {
+   "a": "butter",
+   "b": "olive oil",
+   "weight": 0.7,
+   "note": "用量约 3/4，适合煎炒"
+  },
+  {
+   "a": "butter",
+   "b": "coconut oil",
+   "weight": 0.75,
+   "note": "1:1，适合烘焙"
+  },
+  {
+   "a": "egg",
+   "b": "banana",
+   "weight": 0.5,
+   "note": "半根香蕉泥 ≈ 1 个蛋（甜点）"
+  },
+  {
+   "a": "egg",
+   "b": "applesauce",
+   "weight": 0.5,
+   "note": "1/4 杯苹果泥 ≈ 1 个蛋（烘焙）"
+  },
+  {
+   "a": "egg",
+   "b": "tofu",
+   "weight": 0.45,
+   "note": "嫩豆腐 1/4 杯 ≈ 1 个蛋"
+  },
+  {
+   "a": "chicken",
+   "b": "turkey",
+   "weight": 0.9,
+   "note": "口感接近"
+  },
+  {
+   "a": "chicken",
+   "b": "tofu",
+   "weight": 0.6,
+   "note": "素食替代，先煎定型"
+  },
+  {
+   "a": "chicken",
+   "b": "pork",
+   "weight": 0.7,
+   "note": "注意烹饪时间"
+  },
+  {
+   "a": "chicken",
+   "b": "shrimp",
+   "weight": 0.6,
+   "note": "缩短烹饪时间"
+  },
+  {
+   "a": "ground beef",
+   "b": "ground turkey",
+   "weight": 0.85,
+   "note": "更清淡，多放点油"
+  },
+  {
+   "a": "ground beef",
+   "b": "ground pork",
+   "weight": 0.85,
+   "note": ""
+  },
+  {
+   "a": "beef",
+   "b": "lamb",
+   "weight": 0.7,
+   "note": ""
+  },
+  {
+   "a": "beef",
+   "b": "pork",
+   "weight": 0.65,
+   "note": ""
+  },
+  {
+   "a": "bacon",
+   "b": "ham",
+   "weight": 0.7,
+   "note": "少了烟熏味"
+  },
+  {
+   "a": "sausage",
+   "b": "bacon",
+   "weight": 0.55,
+   "note": ""
+  },
+  {
+   "a": "ham",
+   "b": "turkey",
+   "weight": 0.6,
+   "note": "适合三明治"
+  },
+  {
+   "a": "fish",
+   "b": "salmon",
+   "weight": 0.75,
+   "note": ""
+  },
+  {
+   "a": "fish",
+   "b": "shrimp",
+   "weight": 0.6,
+   "note": ""
+  },
+  {
+   "a": "tuna",
+   "b": "salmon",
+   "weight": 0.7,
+   "note": "罐头鱼互换"
+  },
+  {
+   "a": "tofu",
+   "b": "tempeh",
+   "weight": 0.8,
+   "note": "马来西亚常见，口感更结实"
+  },
+  {
+   "a": "onion",
+   "b": "shallot",
+   "weight": 0.9,
+   "note": "红葱头更甜，东南亚常用"
+  },
+  {
+   "a": "onion",
+   "b": "green onion",
+   "weight": 0.7,
+   "note": "生吃/点缀可以替代"
+  },
+  {
+   "a": "onion",
+   "b": "leek",
+   "weight": 0.75,
+   "note": ""
+  },
+  {
+   "a": "spinach",
+   "b": "kale",
+   "weight": 0.75,
+   "note": ""
+  },
+  {
+   "a": "spinach",
+   "b": "bok choy",
+   "weight": 0.6,
+   "note": "马来西亚菜市场容易买到"
+  },
+  {
+   "a": "cabbage",
+   "b": "bok choy",
+   "weight": 0.7,
+   "note": ""
+  },
+  {
+   "a": "lettuce",
+   "b": "spinach",
+   "weight": 0.6,
+   "note": "嫩菠菜可生吃"
+  },
+  {
+   "a": "zucchini",
+   "b": "eggplant",
+   "weight": 0.6,
+   "note": ""
+  },
+  {
+   "a": "potato",
+   "b": "sweet potato",
+   "weight": 0.75,
+   "note": ""
+  },
+  {
+   "a": "broccoli",
+   "b": "cauliflower",
+   "weight": 0.85,
+   "note": ""
+  },
+  {
+   "a": "bell pepper",
+   "b": "chili pepper",
+   "weight": 0.5,
+   "note": "更辣，少放"
+  },
+  {
+   "a": "tomato",
+   "b": "canned tomato",
+   "weight": 0.85,
+   "note": "1:1"
+  },
+  {
+   "a": "tomato",
+   "b": "tomato sauce",
+   "weight": 0.65,
+   "note": "用于炖煮"
+  },
+  {
+   "a": "tomato sauce",
+   "b": "tomato paste",
+   "weight": 0.75,
+   "note": "番茄膏加水 1:1"
+  },
+  {
+   "a": "tomato sauce",
+   "b": "pasta sauce",
+   "weight": 0.75,
+   "note": ""
+  },
+  {
+   "a": "green bean",
+   "b": "pea",
+   "weight": 0.6,
+   "note": ""
+  },
+  {
+   "a": "lemon",
+   "b": "lime",
+   "weight": 0.9,
+   "note": "1:1"
+  },
+  {
+   "a": "lemon",
+   "b": "vinegar",
+   "weight": 0.5,
+   "note": "只要酸味，用量减半"
+  },
+  {
+   "a": "cilantro",
+   "b": "parsley",
+   "weight": 0.7,
+   "note": ""
+  },
+  {
+   "a": "garlic",
+   "b": "garlic powder",
+   "weight": 0.8,
+   "note": "1 瓣蒜 ≈ 1/8 茶匙蒜粉"
+  },
+  {
+   "a": "ginger",
+   "b": "ground ginger",
+   "weight": 0.7,
+   "note": "1 汤匙鲜姜 ≈ 1/4 茶匙姜粉"
+  },
+  {
+   "a": "chicken broth",
+   "b": "vegetable broth",
+   "weight": 0.9,
+   "note": "1:1"
+  },
+  {
+   "a": "chicken broth",
+   "b": "beef broth",
+   "weight": 0.8,
+   "note": ""
+  },
+  {
+   "a": "honey",
+   "b": "maple syrup",
+   "weight": 0.9,
+   "note": "1:1"
+  },
+  {
+   "a": "brown sugar",
+   "b": "sugar",
+   "weight": 0.75,
+   "note": "加一点蜂蜜"
+  },
+  {
+   "a": "mayonnaise",
+   "b": "yogurt",
+   "weight": 0.6,
+   "note": "更清爽"
+  },
+  {
+   "a": "mayonnaise",
+   "b": "sour cream",
+   "weight": 0.65,
+   "note": ""
+  },
+  {
+   "a": "rice",
+   "b": "pasta",
+   "weight": 0.4,
+   "note": "主食互换"
+  },
+  {
+   "a": "bread",
+   "b": "flour tortilla",
+   "weight": 0.55,
+   "note": "做卷饼/三明治"
+  },
+  {
+   "a": "breadcrumbs",
+   "b": "bread",
+   "weight": 0.7,
+   "note": "面包烤干打碎"
+  },
+  {
+   "a": "breadcrumbs",
+   "b": "oats",
+   "weight": 0.6,
+   "note": "燕麦打碎"
+  },
+  {
+   "a": "flour tortilla",
+   "b": "corn tortilla",
+   "weight": 0.8,
+   "note": ""
+  },
+  {
+   "a": "walnut",
+   "b": "pecan",
+   "weight": 0.9,
+   "note": ""
+  }
+ ]
+}

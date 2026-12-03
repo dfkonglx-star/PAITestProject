@@ -1,0 +1,1712 @@
+{
+ "allspice": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "almond": {
+  "days": 240,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Almonds ",
+  "tip": ""
+ },
+ "almond extract": {
+  "days": 360,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Almond extract",
+  "tip": ""
+ },
+ "almond milk": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "本地设定",
+  "tip": "开封后 7 天内喝完"
+ },
+ "anchovy": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Anchovies",
+  "tip": ""
+ },
+ "apple": {
+  "days": 28,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Apples",
+  "tip": ""
+ },
+ "apple juice": {
+  "days": 6,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Apple juice",
+  "tip": ""
+ },
+ "applesauce": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Applesauce",
+  "tip": ""
+ },
+ "apricot": {
+  "days": 2,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Apricots",
+  "tip": "Timeline for refrigerator applies to ripe fruit."
+ },
+ "artichoke heart": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "arugula": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Arugula",
+  "tip": ""
+ },
+ "asparagus": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Asparagus",
+  "tip": ""
+ },
+ "avocado": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Avocados",
+  "tip": "Timeline for refrigerator applies to ripe fruit."
+ },
+ "bacon": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Bacon",
+  "tip": ""
+ },
+ "baking powder": {
+  "days": 90,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Baking powder",
+  "tip": ""
+ },
+ "baking soda": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Baking soda",
+  "tip": ""
+ },
+ "balsamic vinegar": {
+  "days": 540,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Balsamic vinegar",
+  "tip": ""
+ },
+ "banana": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Bananas",
+  "tip": "Timeline for refrigerator applies to ripe fruit; skin will blacken."
+ },
+ "barbecue sauce": {
+  "days": 120,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Barbecue sauce",
+  "tip": "Refrigeration ensures that commercial sauces and condiments stay fresh for a longer period of time. Shelf-stable commercial barbecue sauce is safe whe"
+ },
+ "basil": {
+  "days": 10,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Basil",
+  "tip": "Will start to discolor."
+ },
+ "bay leaf": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "bean sprout": {
+  "days": 5,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Bean sprouts",
+  "tip": ""
+ },
+ "beef": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Beef",
+  "tip": ""
+ },
+ "beef broth": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Vegetable stock/broth ",
+  "tip": "Bouillon cubes will keep their best quality 1 year. The reconstituted broth lasts 3-4 days in the refrigerator."
+ },
+ "beer": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "未开封常温避光，开封后冷藏"
+ },
+ "beet": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Beets",
+  "tip": ""
+ },
+ "bell pepper": {
+  "days": 4,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Peppers",
+  "tip": ""
+ },
+ "bisquick": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "black bean": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "black pepper": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": ""
+ },
+ "blueberry": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Blueberries",
+  "tip": ""
+ },
+ "bok choy": {
+  "days": 4,
+  "storage": "fridge",
+  "source": "本地设定",
+  "tip": "叶菜高温下容易蔫"
+ },
+ "bourbon": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "未开封常温避光，开封后冷藏"
+ },
+ "brandy": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "未开封常温避光，开封后冷藏"
+ },
+ "bread": {
+  "days": 4,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "高湿环境容易发霉，吃不完可冷冻"
+ },
+ "breadcrumbs": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Breadcrumbs",
+  "tip": ""
+ },
+ "broccoli": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Broccoli and broccoli raab (rapini)",
+  "tip": ""
+ },
+ "brown sugar": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "密封防潮防蚂蚁"
+ },
+ "brussels sprout": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Brussels sprouts",
+  "tip": ""
+ },
+ "butter": {
+  "days": 30,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Butter",
+  "tip": "May be left at room temperature for 1 - 2 days."
+ },
+ "buttermilk": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Buttermilk",
+  "tip": ""
+ },
+ "butternut squash": {
+  "days": 30,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Squash",
+  "tip": ""
+ },
+ "butterscotch chip": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "cabbage": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Cabbage",
+  "tip": ""
+ },
+ "cajun seasoning": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "canned pineapple": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "canned tomato": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "cannellini bean": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "caper": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "caraway seed": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "cardamom": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "carrot": {
+  "days": 14,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Carrots, parsnips",
+  "tip": ""
+ },
+ "cashew": {
+  "days": 180,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Cashews",
+  "tip": ""
+ },
+ "cauliflower": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Cauliflower",
+  "tip": ""
+ },
+ "cayenne pepper": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "celery": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Celery",
+  "tip": ""
+ },
+ "celery salt": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "celery seed": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "cheese": {
+  "days": 21,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Cheese",
+  "tip": ""
+ },
+ "cherry": {
+  "days": 2,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Cherries",
+  "tip": ""
+ },
+ "cherry pie filling": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "默认值",
+  "tip": ""
+ },
+ "chicken": {
+  "days": 1,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Chicken parts",
+  "tip": ""
+ },
+ "chicken broth": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Vegetable stock/broth ",
+  "tip": "Bouillon cubes will keep their best quality 1 year. The reconstituted broth lasts 3-4 days in the refrigerator."
+ },
+ "chickpeas": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "chili pepper": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Hot peppers",
+  "tip": ""
+ },
+ "chili powder": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Chili powder",
+  "tip": ""
+ },
+ "chili sauce": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "chive": {
+  "days": 14,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Chives",
+  "tip": ""
+ },
+ "chocolate": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Chocolate",
+  "tip": ""
+ },
+ "chocolate chip": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "chocolate syrup": {
+  "days": 180,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Chocolate syrup",
+  "tip": ""
+ },
+ "cilantro": {
+  "days": 14,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Cilantro",
+  "tip": ""
+ },
+ "cinnamon": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Cinnamon",
+  "tip": ""
+ },
+ "cocoa powder": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "coconut": {
+  "days": 240,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Coconut",
+  "tip": "Applies to unopened coconut."
+ },
+ "coconut milk": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "coconut oil": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Coconut oil",
+  "tip": "Refrigeration not recommended - makes it difficult to use."
+ },
+ "coffee": {
+  "days": 90,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Coffee",
+  "tip": ""
+ },
+ "coriander": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "corn": {
+  "days": 1,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Corn on the cob",
+  "tip": ""
+ },
+ "corn flake": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "corn syrup": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Corn syrup",
+  "tip": "Keep tightly covered; refrigerate to extend storage life."
+ },
+ "corn tortilla": {
+  "days": 60,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Tortillas",
+  "tip": ""
+ },
+ "cornmeal": {
+  "days": 365,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Cornmeal",
+  "tip": ""
+ },
+ "cornstarch": {
+  "days": 540,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Cornstarch",
+  "tip": ""
+ },
+ "cottage cheese": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Cottage cheese",
+  "tip": ""
+ },
+ "couscous": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "crab": {
+  "days": 1,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Crab meat",
+  "tip": ""
+ },
+ "cranberry": {
+  "days": 60,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Cranberries",
+  "tip": ""
+ },
+ "cranberry juice": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "默认值",
+  "tip": ""
+ },
+ "cream": {
+  "days": 10,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Cream",
+  "tip": ""
+ },
+ "cream cheese": {
+  "days": 14,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Cream cheese",
+  "tip": ""
+ },
+ "cream of chicken soup": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "cream of mushroom soup": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "cream of tartar": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "cucumber": {
+  "days": 4,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Cucumbers",
+  "tip": ""
+ },
+ "cumin": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Cumin",
+  "tip": ""
+ },
+ "cumin seed": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "currant": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "默认值",
+  "tip": ""
+ },
+ "curry powder": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "dates": {
+  "days": 360,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Dates",
+  "tip": ""
+ },
+ "dill": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "egg": {
+  "days": 21,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Eggs",
+  "tip": ""
+ },
+ "egg substitute": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Egg substitutes",
+  "tip": ""
+ },
+ "eggplant": {
+  "days": 4,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Eggplant",
+  "tip": ""
+ },
+ "evaporated milk": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "fennel seed": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "fish": {
+  "days": 1,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Lean fish",
+  "tip": ""
+ },
+ "fish sauce": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "flaxseed": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Flaxseed",
+  "tip": "Not necessary."
+ },
+ "flour": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "密封防潮防虫"
+ },
+ "flour tortilla": {
+  "days": 90,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Tortillas",
+  "tip": ""
+ },
+ "garam masala": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Garam masala",
+  "tip": ""
+ },
+ "garlic": {
+  "days": 14,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "整头蒜放阴凉通风处，剥开后冷藏"
+ },
+ "garlic powder": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Garlic powder",
+  "tip": ""
+ },
+ "garlic salt": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "ginger": {
+  "days": 14,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Ginger root",
+  "tip": ""
+ },
+ "graham cracker": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "graham cracker crumb": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "green bean": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Beans and peas",
+  "tip": ""
+ },
+ "green onion": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Onions",
+  "tip": ""
+ },
+ "ground beef": {
+  "days": 1,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Beef",
+  "tip": ""
+ },
+ "ground ginger": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "ground pork": {
+  "days": 1,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Pork",
+  "tip": ""
+ },
+ "ground turkey": {
+  "days": 1,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Ground turkey or chicken",
+  "tip": ""
+ },
+ "ham": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Ham ",
+  "tip": ""
+ },
+ "hazelnut": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "herb": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Herbs",
+  "tip": ""
+ },
+ "hoisin sauce": {
+  "days": 90,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Hoisin sauce",
+  "tip": ""
+ },
+ "honey": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Honey",
+  "tip": ""
+ },
+ "horseradish": {
+  "days": 90,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Horseradish",
+  "tip": ""
+ },
+ "hot sauce": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Hot sauce",
+  "tip": "Will stay fresher longer if refrigerated."
+ },
+ "ice": {
+  "days": 3650,
+  "storage": "freezer",
+  "source": "本地设定",
+  "tip": ""
+ },
+ "ice cream": {
+  "days": 60,
+  "storage": "freezer",
+  "source": "本地设定",
+  "tip": ""
+ },
+ "instant vanilla pudding": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "默认值",
+  "tip": ""
+ },
+ "jalapeno": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Hot peppers",
+  "tip": ""
+ },
+ "kahlua": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "未开封常温避光，开封后冷藏"
+ },
+ "kale": {
+  "days": 5,
+  "storage": "fridge",
+  "source": "本地设定",
+  "tip": ""
+ },
+ "ketchup": {
+  "days": 180,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Ketchup, cocktail, or chili sauce",
+  "tip": "Refrigeration ensures that commercial sauces and condiments stay fresh for a longer period of time. Shelf-stable commercial ketchup, cocktail sauce, a"
+ },
+ "kidney bean": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "lamb": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Lamb",
+  "tip": ""
+ },
+ "leek": {
+  "days": 10,
+  "storage": "fridge",
+  "source": "本地设定",
+  "tip": ""
+ },
+ "lemon": {
+  "days": 10,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Citrus fruit",
+  "tip": ""
+ },
+ "lemon pepper": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "lemongrass": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Lemongrass",
+  "tip": ""
+ },
+ "lentil": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Lentils",
+  "tip": ""
+ },
+ "lettuce": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Lettuce",
+  "tip": ""
+ },
+ "lime": {
+  "days": 10,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Citrus fruit",
+  "tip": ""
+ },
+ "liquid smoke": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "macadamia nut": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "mango": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Papaya, mango, feijoa, passionfruit, casaha melon",
+  "tip": ""
+ },
+ "maple syrup": {
+  "days": 540,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: \"Genuine\" Maple syrup",
+  "tip": ""
+ },
+ "maraschino cherry": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "默认值",
+  "tip": ""
+ },
+ "margarine": {
+  "days": 30,
+  "storage": "fridge",
+  "source": "本地设定",
+  "tip": ""
+ },
+ "marjoram": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "marshmallow": {
+  "days": 30,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Marshmallows",
+  "tip": ""
+ },
+ "mayonnaise": {
+  "days": 60,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Mayonnaise",
+  "tip": "Refrigeration ensures that commercial sauces and condiments stay fresh for a longer period of time. Shelf-stable commercial mayonnaise is safe when st"
+ },
+ "milk": {
+  "days": 5,
+  "storage": "fridge",
+  "source": "本地设定",
+  "tip": "开封后尽快喝完"
+ },
+ "mint": {
+  "days": 14,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Mint",
+  "tip": ""
+ },
+ "mixed vegetable": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "molasses": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Molasses",
+  "tip": ""
+ },
+ "mushroom": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Mushrooms",
+  "tip": ""
+ },
+ "mustard": {
+  "days": 365,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Mustard",
+  "tip": "Refrigeration ensures that commercial sauces and condiments stay fresh for a longer period of time. Shelf-stable commercial mustard is safe when store"
+ },
+ "mustard powder": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "mustard seed": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "nut": {
+  "days": 120,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Nuts",
+  "tip": ""
+ },
+ "nutmeg": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Nutmeg",
+  "tip": ""
+ },
+ "oats": {
+  "days": 120,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Oats",
+  "tip": ""
+ },
+ "old bay seasoning": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "olive": {
+  "days": 14,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Olives",
+  "tip": ""
+ },
+ "olive oil": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "避光保存"
+ },
+ "onion": {
+  "days": 60,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Onions",
+  "tip": ""
+ },
+ "onion powder": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Onion powder ",
+  "tip": ""
+ },
+ "onion soup mix": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "orange": {
+  "days": 10,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Citrus fruit",
+  "tip": ""
+ },
+ "orange juice": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Orange juice",
+  "tip": "Good for 1 week after date on package."
+ },
+ "orange marmalade": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "oregano": {
+  "days": 14,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Oregano",
+  "tip": ""
+ },
+ "oyster sauce": {
+  "days": 90,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Oyster sauce",
+  "tip": ""
+ },
+ "paprika": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "parsley": {
+  "days": 2,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Parsley",
+  "tip": ""
+ },
+ "parsnip": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "默认值",
+  "tip": ""
+ },
+ "pasta": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Pasta",
+  "tip": ""
+ },
+ "pasta sauce": {
+  "days": 4,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Spaghetti sauce",
+  "tip": ""
+ },
+ "pea": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Beans and peas",
+  "tip": ""
+ },
+ "peach": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Peaches, nectarines, plums, pears, sapote",
+  "tip": "Timeline for refrigerator applies to ripe fruit."
+ },
+ "peanut": {
+  "days": 360,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Peanuts",
+  "tip": ""
+ },
+ "peanut butter": {
+  "days": 60,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Peanut butter",
+  "tip": ""
+ },
+ "pear": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Peaches, nectarines, plums, pears, sapote",
+  "tip": "Timeline for refrigerator applies to ripe fruit."
+ },
+ "pecan": {
+  "days": 270,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Pecans",
+  "tip": ""
+ },
+ "pepperoni": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "pesto": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Pesto",
+  "tip": ""
+ },
+ "pickle": {
+  "days": 30,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Pickles",
+  "tip": ""
+ },
+ "pie crust": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "默认值",
+  "tip": ""
+ },
+ "pimiento": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "默认值",
+  "tip": ""
+ },
+ "pine nut": {
+  "days": 90,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Pine nuts",
+  "tip": ""
+ },
+ "pineapple": {
+  "days": 5,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Pineapple",
+  "tip": "Timeline for refrigerator applies to ripe fruit."
+ },
+ "pineapple juice": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "默认值",
+  "tip": ""
+ },
+ "pinto bean": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "pizza sauce": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "poppy seed": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "pork": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Pork",
+  "tip": ""
+ },
+ "potato": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Potatoes",
+  "tip": "The United States Potato Board notes refrigeration can cause potatoes to darken during cooking and to develop an unpleasantly sweet taste."
+ },
+ "poultry seasoning": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "powdered milk": {
+  "days": 90,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Powdered milk",
+  "tip": "3 - 5 year timetable based on cool temperatures, dark storage. May spoil as quickly as 3 months in hot temperatures."
+ },
+ "powdered sugar": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "密封防潮"
+ },
+ "prosciutto": {
+  "days": 60,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Prosciutto",
+  "tip": ""
+ },
+ "puff pastry": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "默认值",
+  "tip": ""
+ },
+ "pumpkin": {
+  "days": 90,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Pumpkins",
+  "tip": ""
+ },
+ "pumpkin pie spice": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "pumpkin puree": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "quinoa": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Quinoa",
+  "tip": ""
+ },
+ "radish": {
+  "days": 10,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Radishes",
+  "tip": ""
+ },
+ "raisin": {
+  "days": 180,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Fruits, dried",
+  "tip": ""
+ },
+ "raspberry": {
+  "days": 2,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Raspberries",
+  "tip": ""
+ },
+ "red food coloring": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "red pepper flakes": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "red wine": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "未开封常温避光，开封后冷藏"
+ },
+ "refried bean": {
+  "days": 2,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Refried beans",
+  "tip": ""
+ },
+ "refrigerated crescent dinner roll": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "默认值",
+  "tip": ""
+ },
+ "rhubarb": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Rhubarb",
+  "tip": ""
+ },
+ "rice": {
+  "days": 180,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Rice",
+  "tip": ""
+ },
+ "ricotta cheese": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "本地设定",
+  "tip": "开封后 5-7 天"
+ },
+ "rosemary": {
+  "days": 14,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Rosemary",
+  "tip": ""
+ },
+ "rum": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "未开封常温避光，开封后冷藏"
+ },
+ "sage": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "salad dressing": {
+  "days": 30,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Salad dressings",
+  "tip": "Refrigeration ensures that commercial sauces and condiments stay fresh for a longer period of time. Shelf-stable commercial salad dressing is safe whe"
+ },
+ "salmon": {
+  "days": 1,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Fatty fish",
+  "tip": ""
+ },
+ "salsa": {
+  "days": 30,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Salsa",
+  "tip": "Refrigeration ensures that commercial sauces and condiments stay fresh for a longer period of time. Shelf-stable commercial salsa is safe when stored "
+ },
+ "salt": {
+  "days": 3650,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": ""
+ },
+ "sauerkraut": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "sausage": {
+  "days": 1,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Sausage",
+  "tip": ""
+ },
+ "scallop": {
+  "days": 1,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Scallops",
+  "tip": ""
+ },
+ "seasoned salt": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "seasoning": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "sesame oil": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Sesame oil",
+  "tip": ""
+ },
+ "sesame seed": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Sesame seeds",
+  "tip": ""
+ },
+ "shallot": {
+  "days": 60,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Onions",
+  "tip": ""
+ },
+ "sherry": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "未开封常温避光，开封后冷藏"
+ },
+ "shortening": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Shortening",
+  "tip": ""
+ },
+ "shrimp": {
+  "days": 1,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Shrimp, crayfish",
+  "tip": ""
+ },
+ "snow pea": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Beans and peas",
+  "tip": ""
+ },
+ "sour cream": {
+  "days": 14,
+  "storage": "fridge",
+  "source": "本地设定",
+  "tip": ""
+ },
+ "soy milk": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "本地设定",
+  "tip": "开封后 7 天内喝完"
+ },
+ "soy sauce": {
+  "days": 30,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Soy sauce or teriyaki sauce",
+  "tip": "Refrigeration ensures that commercial sauces and condiments stay fresh for a longer period of time. Shelf-stable commercial soy sauce and teriyaki sau"
+ },
+ "spinach": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Lettuce",
+  "tip": ""
+ },
+ "strawberry": {
+  "days": 2,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Strawberries",
+  "tip": ""
+ },
+ "sugar": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "密封防潮防蚂蚁"
+ },
+ "sun-dried tomato": {
+  "days": 90,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Sun dried tomatoes",
+  "tip": ""
+ },
+ "sunflower seed": {
+  "days": 360,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Sunflower seeds",
+  "tip": ""
+ },
+ "sweet potato": {
+  "days": 14,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Yams/sweet potatoes",
+  "tip": ""
+ },
+ "sweetened condensed milk": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "taco seasoning": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "tahini": {
+  "days": 21,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Tahini",
+  "tip": ""
+ },
+ "tarragon": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "tempeh": {
+  "days": 5,
+  "storage": "fridge",
+  "source": "本地设定",
+  "tip": "马来西亚常见发酵豆制品"
+ },
+ "tequila": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "未开封常温避光，开封后冷藏"
+ },
+ "teriyaki sauce": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "thyme": {
+  "days": 14,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Thyme",
+  "tip": ""
+ },
+ "tofu": {
+  "days": 4,
+  "storage": "fridge",
+  "source": "本地设定",
+  "tip": "泡清水冷藏，每天换水；室温下当天用完"
+ },
+ "tomato": {
+  "days": 5,
+  "storage": "fridge",
+  "source": "本地设定",
+  "tip": "马来西亚室温下 2-3 天易软烂，建议冷藏"
+ },
+ "tomato juice": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "默认值",
+  "tip": ""
+ },
+ "tomato paste": {
+  "days": 5,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Tomato paste",
+  "tip": ""
+ },
+ "tomato sauce": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Tomato sauce",
+  "tip": "Refrigerating unopened jars will NOT lengthen shelf life."
+ },
+ "tomato soup": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "tuna": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Tuna",
+  "tip": ""
+ },
+ "turkey": {
+  "days": 1,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Turkey parts",
+  "tip": ""
+ },
+ "turmeric": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "vanilla extract": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "vegetable broth": {
+  "days": 3,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Vegetable stock/broth ",
+  "tip": "Bouillon cubes will keep their best quality 1 year. The reconstituted broth lasts 3-4 days in the refrigerator."
+ },
+ "vegetable oil": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": ""
+ },
+ "vinegar": {
+  "days": 730,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Vinegar",
+  "tip": ""
+ },
+ "vodka": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "未开封常温避光，开封后冷藏"
+ },
+ "walnut": {
+  "days": 270,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Walnuts",
+  "tip": ""
+ },
+ "water": {
+  "days": 3650,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": ""
+ },
+ "water chestnut": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "罐头未开封常温保存；开封后冷藏，3-4 天内用完"
+ },
+ "wheat germ": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "whipped cream": {
+  "days": 21,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Whipped cream",
+  "tip": ""
+ },
+ "white wine": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "本地设定",
+  "tip": "未开封常温避光，开封后冷藏"
+ },
+ "worcestershire sauce": {
+  "days": 365,
+  "storage": "pantry",
+  "source": "USDA FoodKeeper: Worcestershire sauce",
+  "tip": "Refrigeration ensures that commercial sauces and condiments stay fresh for a longer period of time. Shelf-stable commercial worcestershire sauce is sa"
+ },
+ "yeast": {
+  "days": 120,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Yeast",
+  "tip": ""
+ },
+ "yellow cake mix": {
+  "days": 180,
+  "storage": "pantry",
+  "source": "默认值",
+  "tip": ""
+ },
+ "yellow squash": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Zucchini",
+  "tip": ""
+ },
+ "yogurt": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Yogurt",
+  "tip": ""
+ },
+ "zucchini": {
+  "days": 7,
+  "storage": "fridge",
+  "source": "USDA FoodKeeper: Zucchini",
+  "tip": ""
+ }
+}
