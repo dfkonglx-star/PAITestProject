@@ -31,6 +31,7 @@ SEED = 42
 
 
 def parse_list(x):
+    """把 csv 里的字符串 \"['a', 'b']\" 解析成列表；解析失败返回 []"""
     try:
         v = ast.literal_eval(x)
         return [str(t).strip() for t in v if str(t).strip()] if isinstance(v, list) else []
@@ -53,6 +54,7 @@ def find_recipe_csv():
 
 
 def main():
+    """完整清洗流程：读 csv -> 统一食材名 -> 建词库 -> 保质期/替代表 -> 筛选 -> 写 3 个 JSON"""
     OUT.mkdir(exist_ok=True)
     csv, cols = find_recipe_csv()
     df = pd.read_csv(csv, usecols=list(cols.values())).rename(columns={v: k for k, v in cols.items()})
@@ -83,18 +85,33 @@ def main():
 
     shelf, no_shelf = build_shelf_life(vocab, load_foodkeeper())
 
-    # 筛选：全部食材都在词库、需要 2-8 种、至少 2 步、至少一种易坏食材
-    keep = []
+    # 筛选：逐个条件检查，并记录每一步还剩多少道
+    keep, left = [], Counter()
     for row, s in zip(df.itertuples(index=False), canon):
         required = sorted(s - STAPLES)
         steps = parse_list(row.steps)
-        if (s and s <= recipe_vocab and 2 <= len(required) <= MAX_REQUIRED and len(steps) >= 2
-                and any(shelf[x]["days"] <= 14 for x in required)):
-            desc = getattr(row, "description", "")
-            keep.append({"id": int(row.id), "name": " ".join(str(row.name).split()),
-                         "minutes": int(getattr(row, "minutes", 0) or 0), "required": required,
-                         "staples": sorted(s & STAPLES), "steps": steps,
-                         "description": desc.strip()[:240] if isinstance(desc, str) else ""})
+        if not (s and s <= recipe_vocab):
+            continue
+        left["1"] += 1
+        if not 2 <= len(required) <= MAX_REQUIRED:
+            continue
+        left["2"] += 1
+        if len(steps) < 2:
+            continue
+        left["3"] += 1
+        if not any(shelf[x]["days"] <= 14 for x in required):
+            continue
+        left["4"] += 1
+        desc = getattr(row, "description", "")
+        keep.append({"id": int(row.id), "name": " ".join(str(row.name).split()),
+                     "minutes": int(getattr(row, "minutes", 0) or 0), "required": required,
+                     "staples": sorted(s & STAPLES), "steps": steps,
+                     "description": desc.strip()[:240] if isinstance(desc, str) else ""})
+    print("筛选过程：")
+    print(f"  ① 食材全在词库：剩 {left['1']} 条")
+    print(f"  ② 需要 2-{MAX_REQUIRED} 种食材：剩 {left['2']} 条")
+    print(f"  ③ 至少 2 步：剩 {left['3']} 条")
+    print(f"  ④ 至少一种易坏食材（<=14 天）：剩 {left['4']} 条")
     random.Random(SEED).shuffle(keep)
     recipes = sorted(keep[:N_RECIPES], key=lambda r: r["id"])
     print(f"符合条件的食谱 {len(keep)} 条，保留 {len(recipes)} 条")
